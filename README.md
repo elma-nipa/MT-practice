@@ -1,1 +1,1 @@
-This a Online Money Transfer site made with html,css,js.
+This is a practice project built using HTML, CSS, and JavaScript.
